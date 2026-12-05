@@ -25,3 +25,13 @@ An agentic system typically relies on four foundational pillars working in a con
   - Reflection & Self-Correction
      Before finalizing a task, the agent critiques its own work—running unit tests, checking constraints, or verifying facts—and loops back to fix mistakes autonomously.
 
+# Common Design Patterns & Multi-Agent Systems
+As tasks grow more complex, developers move beyond a single agent to Multi-Agent Orchestration using frameworks like LangGraph, CrewAI, or AutoGen:
+
+Different design patterns are
+ - Router / Supervisor Pattern
+     A central orchestrator delegates specialized subtasks to dedicated worker agents (e.g., a Researcher Agent, a Coder Agent, and a QA Reviewer Agent).
+ - Sequential & Parallel Pipelines
+     Agents pass structured state along a directed graph, running independent checks concurrently before merging results.
+ - Human-in-the-Loop
+     Guardrails that pause execution to ask for human approval before high-stakes actions, such as executing financial transactions, deploying production code, or sending external emails.
