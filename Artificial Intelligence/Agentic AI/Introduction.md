@@ -46,6 +46,6 @@ For any agentic system, LLMs are its brain which basically empower the agent to 
      - We can use Hugging Face to download LLMs on standalone server. So when such LLMs are executed the server needs to have high computing resources(GPU).
      - We can also use Ollama to download LLMs and executed them on a standalone server. To do the first download Ollama from https://ollama.com/download. Then choose a model fits for the server and execute ollama run command for starting an LLM.
         For example: If we want to execute model 'gemma4', then execute below command on server
-```
-   ollama run gemma4:e4b
-```
+           ```
+               ollama run gemma4:e4b
+           ```
