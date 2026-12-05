@@ -35,3 +35,17 @@ Different design patterns are
      Agents pass structured state along a directed graph, running independent checks concurrently before merging results.
  - **Human-in-the-Loop:**
      Guardrails that pause execution to ask for human approval before high-stakes actions, such as executing financial transactions, deploying production code, or sending external emails.
+
+# Large Language Model(LLM)
+For any agentic system, LLMs are its brain which basically empower the agent to perform reasoning and decision making on a given task. For LLM to be active it needs huge computing resources. So there are two different options we can use to run a LLM
+  - **Execute on cloud environment:**
+    There are lot of cloud providers which allows users to purchase API access to LLM and create agents out of it.
+    For example: openrouter.ai, Vertex AI (Google), AI Foundry(MS Azure), Bedrock(Amazon)
+  
+  - **Execute on standalone server:**
+     - We can use Hugging Face to download LLMs on standalone server. So when such LLMs are executed the server needs to have high computing resources(GPU).
+     - We can also use Ollama to download LLMs and executed them on a standalone server. To do the first download Ollama from https://ollama.com/download. Then choose a model fits for the server and execute ollama run command for starting an LLM.
+        For example: If we want to execute model 'gemma4', then execute below command on server
+```
+   ollama run gemma4:e4b
+```
