@@ -36,7 +36,7 @@ Different design patterns are
  - **Human-in-the-Loop:**
      Guardrails that pause execution to ask for human approval before high-stakes actions, such as executing financial transactions, deploying production code, or sending external emails.
 
-# Large Language Model(LLM)
+# Running Large Language Model(LLM)
 For any agentic system, LLMs are its brain which basically empower the agent to perform reasoning and decision making on a given task. For LLM to be active it needs huge computing resources. So there are two different options we can use to run a LLM
   - **Execute on cloud environment:**
     There are lot of cloud providers which allows users to purchase API access to LLM and create agents out of it.
