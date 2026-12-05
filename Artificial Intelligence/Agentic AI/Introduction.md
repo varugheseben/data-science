@@ -15,14 +15,14 @@ Traditional generative AI (like a standard chatbot) operates in a single-turn In
 
 # Core Architecture of an AI Agent
 An agentic system typically relies on four foundational pillars working in a continuous loop (often called ReAct — Reason + Act):
-  - Planning & Reasoning
+  - **Planning & Reasoning:**
      The model acts as a cognitive router, decomposing a broad objective into smaller, logical subtasks.
-  - Tool Use(Function Calling)
+  - **Tool Use(Function Calling):**
      Agents connect to the outside world through deterministic tools—such as web search, SQL databases, Python interpreters, shell terminals, or third-party REST APIs—to gather live data and perform real actions.
-  - Memory
+  - **Memory:**
      - Short-term memory tracks the immediate context window, tool outputs, and current task state.
      - Long-term memory uses vector databases or external storage to retain user preferences, past learnings, and domain knowledge across sessions.
-  - Reflection & Self-Correction
+  - **Reflection & Self-Correction:**
      Before finalizing a task, the agent critiques its own work—running unit tests, checking constraints, or verifying facts—and loops back to fix mistakes autonomously.
 
 # Common Design Patterns & Multi-Agent Systems
