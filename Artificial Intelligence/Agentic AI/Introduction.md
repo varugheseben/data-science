@@ -50,4 +50,4 @@ For any agentic system, LLMs are its brain which basically empower the agent to 
                ollama run gemma4:e4b
            ```
        
-        Note: ```gemma4:e4b``` is the lightweight version of Gemma4
+        **Note:** ```gemma4:e4b``` is the lightweight version of Gemma4
