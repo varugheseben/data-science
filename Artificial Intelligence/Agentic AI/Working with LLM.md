@@ -12,6 +12,8 @@
    - Install LangChainOpenRouter Python library
 
      ``` pip install -U "langchain-openrouter" ```
-  
+
+  **Implementation Example**
+    - [Example 1]()
   
      
