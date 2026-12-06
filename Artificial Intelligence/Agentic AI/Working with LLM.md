@@ -14,6 +14,6 @@
      ``` pip install -U "langchain-openrouter" ```
 
   **Implementation Example**
-    - [Example 1](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implmentation_1.ipynb)
+  - [Example 1](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implmentation_1.ipynb)
   
      
