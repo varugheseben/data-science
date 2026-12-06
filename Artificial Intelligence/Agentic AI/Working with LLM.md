@@ -10,6 +10,8 @@
 
      ``` pip install -U langchain ```
    - Install LangChainOpenRouter Python library
+
+     ``` pip install -U "langchain-openrouter" ```
   
   
      
