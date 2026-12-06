@@ -51,3 +51,5 @@ For any agentic system, LLMs are its brain which basically empower the agent to 
            ```
        
         **Note:** ```gemma4:e4b``` is the lightweight version of Gemma4
+
+  Read on [Working with LLM](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Working%20with%20LLM.md)
