@@ -18,6 +18,7 @@
    - [OpenRouter Chat Model Integration](https://docs.langchain.com/oss/python/integrations/chat/openrouter)
 
   **Implementation Example**
-  - [Example 1](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implmentation_1.ipynb)
+  - [Example 1 - Using provider model class](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implmentation_1.ipynb)
+  - [Example 2 - Using init_chat_model]()
   
      
