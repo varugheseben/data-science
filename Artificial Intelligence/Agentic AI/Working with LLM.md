@@ -6,7 +6,9 @@
    - Then we create a API key for accessing the LLM APIs
 
   Once we have API key created then we can use **LangChain** to connect to the LLM APIs. Below are the steps to connect to a LLM API
-   - Install Langchain Python library ``` pip install -U langchain ```
+   - Install Langchain Python library
+
+     ``` pip install -U langchain ```
    - Install LangChainOpenRouter Python library
   
   
