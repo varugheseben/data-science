@@ -22,6 +22,11 @@
   - [Example 2 - Using init_chat_model](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_2.ipynb)
   - [Example 3 - Secured Way to handle API Key](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_3.ipynb)
   - [Example 4 - Controlling Non deterministic behavior of LLM](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_4.ipynb)
+
+# Knowledge Cutoff Date of LLM
+  This is the date till LLM has trained knowledge about.
+  For example:
+      Lets say a LLM's knowledge cut off date is Jan/01/2026. So if you ask any thing which happened after Jan/01/2026 LLM may not be giving accurate information as it doesnt have knowledge.
     
   
      
