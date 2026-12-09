@@ -80,5 +80,6 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
      **Returning Results**
        The vector database returns Doc A (and optionally Doc B if top_k = 2) in a few milliseconds.
 
-## Case Study (Similarity Search)
+## Case Study for usage of Embedding and Vector databases
+  - **Similarity Search**
 
