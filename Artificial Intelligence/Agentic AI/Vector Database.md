@@ -55,6 +55,9 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
         
            $$\Vert{}\vec{A}\Vert{} = \sqrt{0.85^2 + 0.88^2 + 0.90^2 + 0.02^2} \approx 1.519$$
           - **Final Score:**
+
+           $$\frac{2.350}{1.547 \times 1.519} \approx \mathbf{0.999}$$
+            
        - **Ranking all documents**
 
      |Document|Text|Cosine Similarity|Match Verdict|
