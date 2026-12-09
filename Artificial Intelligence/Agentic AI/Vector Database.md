@@ -6,7 +6,7 @@ A vector database is a specialized database designed to store, index, and query 
 
 Unlike traditional relational databases (such as MySQL or PostgreSQL) that search for exact keyword or value matches, a vector database finds data based on conceptual similarity using mathematical distance metrics.
 
-[!Embedding](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Embeddings.jpg)
+![Embedding](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Embeddings.jpg)
 
 ## Why we need vector database ?
 
