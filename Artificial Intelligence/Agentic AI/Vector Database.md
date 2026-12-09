@@ -16,7 +16,7 @@ So if a user searches for "how to fix a frozen screen," a traditional SQL query 
 
 **How embeddings solve this:** An embedding model maps both phrases to coordinates close to each other in multi-dimensional vector space (often 768 to 3,072+ dimensions) because their meanings align.
 
-**How Vector DBs help:** They measure mathematical distance—typically Cosine Similarity, Euclidean Distance ($L_2$), or Dot Product—to return conceptually related results even when zero keywords match. Basically database performs an **Approximate Nearest Neighbor(ANN)** search to find the closest stored vector using distance metrics like 
+**How Vector DBs help:** They measure mathematical distance—typically Cosine Similarity, Euclidean Distance ($L_2$), or Dot Product—to return conceptually related results even when zero keywords match. Basically database performs an **Approximate Nearest Neighbor(ANN)** search to find the closest stored vector using distance metrics mathematical functions like 
  - **Cosine Similarity:** Measures the angle between two vectors (ideal for text semantic similarity)
  - **Euclidean Distance($L_2$):**: Measures the straight-line distance between two points.
  - **Dot Product:** Measures both angle and magnitude.
