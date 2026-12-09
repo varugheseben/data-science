@@ -8,6 +8,13 @@ Unlike traditional relational databases (such as MySQL or PostgreSQL) that searc
 
 ![Embedding](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Embeddings.jpg)
 
+**Examples**
+ - Pinecone (fully managed)
+ - Qdrant (Rust-based, strong filtering)
+ - Weaviate (built-in vectorization modules)
+ - Milvus (distributed, large-scale)
+ - Chroma (lightweight, popular for local prototyping).
+
 ## Why we need vector database ?
 
 Traditional databases(like SQL or NoSQL) store structured data and search for exact keyword match or rigid filters. AI models, however, operate on unstructured data(like text, image, audio, code)  which are represented as numerical arrays called vector embeddings.
