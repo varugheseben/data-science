@@ -57,7 +57,8 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
          $$\Vert{}\vec{Q}\Vert{} = \sqrt{0.88^2 + 0.91^2 + 0.89^2 + 0.01^2} \approx 1.547$$
         
          $$\Vert{}\vec{A}\Vert{} = \sqrt{0.85^2 + 0.88^2 + 0.90^2 + 0.02^2} \approx 1.519$$
-      - 
+      - Final Score:
+         $$\frac{2.350}{1.547 \times 1.519} \approx \mathbf{0.999}$$
           
     
     
