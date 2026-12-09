@@ -49,8 +49,9 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
 $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Vert{}\vec{Q}\Vert{} \Vert{}\vec{D}\Vert{}}$$
        - **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
           - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
-            
-              $$(0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350$$
+$$
+(0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350
+$$
           - **Magnitudes ($\Vert{}\vec{Q}\Vert{}$ and $\Vert{}\vec{A}\Vert{}$):**
           - **Final Score:**
        - **Ranking all documents**
