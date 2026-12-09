@@ -52,7 +52,7 @@ $$
 $$
 
 
-      - **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
+  - **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
           - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
         
            $$
