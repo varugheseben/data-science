@@ -47,7 +47,7 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
      **Calculating Semantic Similarity**
        The vector database now traverses its index to find vectors with the smallest angle (or shortest distance) to $\vec{Q}$. The most common metric is Cosine Similarity, which measures the cosine of the angle $\theta$ between two vectors (ranging from -1 opposite to 1 identical):
 
-         $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Vert{}\vec{Q}\Vert{} \Vert{}\vec{D}\Vert{}}$$
+       $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Vert{}\vec{Q}\Vert{} \Vert{}\vec{D}\Vert{}}$$
 
      **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
       - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
