@@ -52,8 +52,8 @@ $$
 $$
 
 
-  - **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
-          - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
+- **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
+ - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
         
            $$
            (0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350
