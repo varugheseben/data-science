@@ -51,17 +51,26 @@ $$
 \text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Vert{}\vec{Q}\Vert{} \Vert{}\vec{D}\Vert{}}
 $$
 
-     **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
-      - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
+
+       - **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
+          - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
         
-         $$(0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350$$
-      - **Magnitudes ($\Vert{}\vec{Q}\Vert{}$ and $\Vert{}\vec{A}\Vert{}$):**
+           $$
+           (0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350
+           $$
+          - **Magnitudes ($\Vert{}\vec{Q}\Vert{}$ and $\Vert{}\vec{A}\Vert{}$):**
         
-         $$\Vert{}\vec{Q}\Vert{} = \sqrt{0.88^2 + 0.91^2 + 0.89^2 + 0.01^2} \approx 1.547$$
+           $$
+           \Vert{}\vec{Q}\Vert{} = \sqrt{0.88^2 + 0.91^2 + 0.89^2 + 0.01^2} \approx 1.547
+           $$
         
-         $$\Vert{}\vec{A}\Vert{} = \sqrt{0.85^2 + 0.88^2 + 0.90^2 + 0.02^2} \approx 1.519$$
-      - **Final Score:**
-         $$\frac{2.350}{1.547 \times 1.519} \approx \mathbf{0.999}$$
+           $$
+           \Vert{}\vec{A}\Vert{} = \sqrt{0.85^2 + 0.88^2 + 0.90^2 + 0.02^2} \approx 1.519
+           $$
+          - **Final Score:**
+           $$
+           \frac{2.350}{1.547 \times 1.519} \approx \mathbf{0.999}
+           $$
 
      **Ranking all documents**
 
