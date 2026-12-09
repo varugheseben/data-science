@@ -17,7 +17,7 @@ Unlike traditional relational databases (such as MySQL or PostgreSQL) that searc
 
 ## Vector Embedding Ingestion and Retrieval Flow
 
-![Vector Embedding Ingestion and Retrieval Flow]()
+![Vector Embedding Ingestion and Retrieval Flow](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Vector_embedding_ingestion_and_retrieval_flow.jpg)
 
 ## Why we need vector database ?
 
