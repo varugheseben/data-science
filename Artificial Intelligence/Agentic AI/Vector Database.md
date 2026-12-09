@@ -66,6 +66,8 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
      |Document|Text|Cosine Similarity|Match Verdict|
      |--------|----|-----------------|-------------|
      |Doc A|```"Troubleshooting an unresponsive display"```|0.999|Top Match (Near-identical direction)|
+     |Doc B|```"How to reboot your laptop safely"```|0.931|Secondary Match (Related fix, less display-specific)|
+     |Doc C|```"How to update your billing credit card"```|0.201|Ignored (Nearly orthogonal vector angle)|
           
     
     
