@@ -67,4 +67,4 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
      |Doc C|```"How to update your billing credit card"```|0.201|Ignored (Nearly orthogonal vector angle)|
 
      **Returning Results**
-    The vector database returns Doc A (and optionally Doc B if top_k = 2) in a few milliseconds.
+       The vector database returns Doc A (and optionally Doc B if top_k = 2) in a few milliseconds.
