@@ -17,7 +17,7 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
   - Step 3: **Calculating Semantic Similarity**
   - Step 4: **Returning Results**
 
-  **Indexing the Knowledge Base**
+  --> **Indexing the Knowledge Base**
   Suppose your knowledge base has three support articles. Before any user asks a question, you pass each document through an embedding model (e.g., text-embedding-3-small, bge-large, or nomic-embed-text).
 
   Each dimension in the output vector implicitly captures a latent semantic concept learned during training—for example:
