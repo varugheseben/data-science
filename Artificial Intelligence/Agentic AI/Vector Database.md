@@ -17,24 +17,24 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
   - Step 3: **Calculating Semantic Similarity**
   - Step 4: **Returning Results**
 
-  --> **Indexing the Knowledge Base**
-  Suppose your knowledge base has three support articles. Before any user asks a question, you pass each document through an embedding model (e.g., text-embedding-3-small, bge-large, or nomic-embed-text).
+     **Indexing the Knowledge Base**
+     Suppose your knowledge base has three support articles. Before any user asks a question, you pass each document through an embedding model (e.g., text-embedding-3-small, bge-large, or nomic-embed-text).
 
-  Each dimension in the output vector implicitly captures a latent semantic concept learned during training—for example:
-  ```[Hardware/Display, System Hang/Crash, Troubleshooting Action, Billing/Account]```
+     Each dimension in the output vector implicitly captures a latent semantic concept learned during training—for example:
+     ```[Hardware/Display, System Hang/Crash, Troubleshooting Action, Billing/Account]```
 
-   - Doc A: ```"Troubleshooting an unresponsive display"```
-      $$\vec{A} = [0.85,\ 0.88,\ 0.90,\ 0.02]$$
+     - Doc A: ```"Troubleshooting an unresponsive display"```
+         $$\vec{A} = [0.85,\ 0.88,\ 0.90,\ 0.02]$$
 
-   - Doc B: ```"How to reboot your laptop safely"```
-      $$\vec{B} = [0.40,\ 0.75,\ 0.85,\ 0.05]$$
+     - Doc B: ```"How to reboot your laptop safely"```
+         $$\vec{B} = [0.40,\ 0.75,\ 0.85,\ 0.05]$$
 
-   - Doc C: ```"How to update your billing credit card"```
-      $$\vec{C} = [0.01,\ 0.02,\ 0.30,\ 0.95]$$
+     - Doc C: ```"How to update your billing credit card"```
+         $$\vec{C} = [0.01,\ 0.02,\ 0.30,\ 0.95]$$
 
-   The vector database stores these arrays alongside the original text and organizes them into an HNSW graph (linking nearby vectors together so it doesn't have to scan every document later)
+     The vector database stores these arrays alongside the original text and organizes them into an HNSW graph (linking nearby vectors together so it doesn't have to scan every document later)
 
-   **Embedding the User Query**
+     **Embedding the User Query**
    When the user types ```"how to fix a frozen screen"```, the application sends that exact string to the same embedding model. Embedding model does below actions on user input
   - **Tokenization:** The model breaks the text into subword tokens.```["how", "to", "fix", "a", "frozen", "screen"]```
   - **Contextual Encoding:** Through self-attention layers, the model recognizes that ```"frozen"``` and ```"screen"``` refers to a display crash (not ice), and ```"how to fix"``` signals to troubleshooting
