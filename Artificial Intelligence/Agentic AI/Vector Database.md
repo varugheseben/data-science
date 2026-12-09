@@ -35,12 +35,12 @@ To understand how a vector database matches "how to fix a frozen screen" to a do
      The vector database stores these arrays alongside the original text and organizes them into an HNSW graph (linking nearby vectors together so it doesn't have to scan every document later)
 
      **Embedding the User Query**
-   When the user types ```"how to fix a frozen screen"```, the application sends that exact string to the same embedding model. Embedding model does below actions on user input
-  - **Tokenization:** The model breaks the text into subword tokens.```["how", "to", "fix", "a", "frozen", "screen"]```
-  - **Contextual Encoding:** Through self-attention layers, the model recognizes that ```"frozen"``` and ```"screen"``` refers to a display crash (not ice), and ```"how to fix"``` signals to troubleshooting
-  - **Creates Vector Output:** The model outputs a query vector $\vec{Q}$ in the exact same 4D space:
+     When the user types ```"how to fix a frozen screen"```, the application sends that exact string to the same embedding model. Embedding model does below actions on user input
+      - **Tokenization:** The model breaks the text into subword tokens.```["how", "to", "fix", "a", "frozen", "screen"]```
+      - **Contextual Encoding:** Through self-attention layers, the model recognizes that ```"frozen"``` and ```"screen"``` refers to a display crash (not ice), and ```"how to fix"``` signals to troubleshooting
+      - **Creates Vector Output:** The model outputs a query vector $\vec{Q}$ in the exact same 4D space:
        $$\vec{Q} = [0.88,\ 0.91,\ 0.89,\ 0.01]$$
 
-   **Note:**
+      **Note:**
       ```"frozen"``` and ```"screen"``` do not appear in Doc A but their coordinates align almost identically across the first three dimensions.
     
