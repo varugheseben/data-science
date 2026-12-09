@@ -9,3 +9,27 @@ So if a user searches for "how to fix a frozen screen," a traditional SQL query 
 **How embeddings solve this:** An embedding model maps both phrases to coordinates close to each other in multi-dimensional vector space (often 768 to 3,072+ dimensions) because their meanings align.
 
 **How Vector DBs help:** They measure mathematical distance—typically Cosine Similarity, Euclidean Distance ($L_2$), or Dot Product—to return conceptually related results even when zero keywords match.
+
+**Details of how vector databases helps in determining semantic similarity**
+To understand how a vector database matches "how to fix a frozen screen" to a document without matching keywords, we can trace the entire lifecycle from raw text to mathematical similarity using a simplified 4-dimensional vector space (in reality, models use 768 to 3,072+ dimensions).
+  - Step 1: **Indexing the Knowledge Base**
+  - Step 2: **Embedding the User Query**
+  - Step 3: **Calculating Semantic Similarity**
+  - Step 4: **Returning Results**
+
+  **Indexing the Knowledge Base**
+    Suppose your knowledge base has three support articles. Before any user asks a question, you pass each document through an embedding model (e.g., text-embedding-3-small, bge-large, or nomic-embed-text).
+
+    Each dimension in the output vector implicitly captures a latent semantic concept learned during training—for example:
+    ```[Hardware/Display, System Hang/Crash, Troubleshooting Action, Billing/Account]```
+
+    - Doc A: ```Troubleshooting an unresponsive display```
+      $$\vec{A} = [0.85,\ 0.88,\ 0.90,\ 0.02]$$
+
+    - Doc B: ```How to reboot your laptop safely```
+      $$\vec{B} = [0.40,\ 0.75,\ 0.85,\ 0.05]$$
+
+    - Doc C: ```How to update your billing credit card```
+      $$\vec{C} = [0.01,\ 0.02,\ 0.30,\ 0.95]$$
+
+   The vector database stores these arrays alongside the original text and organizes them into an HNSW graph (linking nearby vectors together so it doesn't have to scan every document later)
