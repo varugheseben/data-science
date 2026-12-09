@@ -66,29 +66,5 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
      |Doc B|```"How to reboot your laptop safely"```|0.931|Secondary Match (Related fix, less display-specific)|
      |Doc C|```"How to update your billing credit card"```|0.201|Ignored (Nearly orthogonal vector angle)|
 
-
-
-- **Comparing $\vec{Q}$ against Doc A (```"Troubleshooting an unresponsive display"```)**
- - **Dot Product ($\vec{Q} \cdot \vec{A}$):**
-        
-           $$
-           (0.88 \times 0.85) + (0.91 \times 0.88) + (0.89 \times 0.90) + (0.01 \times 0.02) = 0.748 + 0.801 + 0.801 + 0.0002 = 2.350
-           $$
-          - **Magnitudes ($\Vert{}\vec{Q}\Vert{}$ and $\Vert{}\vec{A}\Vert{}$):**
-        
-           $$
-           \Vert{}\vec{Q}\Vert{} = \sqrt{0.88^2 + 0.91^2 + 0.89^2 + 0.01^2} \approx 1.547
-           $$
-        
-           $$
-           \Vert{}\vec{A}\Vert{} = \sqrt{0.85^2 + 0.88^2 + 0.90^2 + 0.02^2} \approx 1.519
-           $$
-          - **Final Score:**
-           $$
-           \frac{2.350}{1.547 \times 1.519} \approx \mathbf{0.999}
-           $$
-
-     **Ranking all documents**
-          
-    
-    
+     **Returning Results**
+    The vector database returns Doc A (and optionally Doc B if top_k = 2) in a few milliseconds.
