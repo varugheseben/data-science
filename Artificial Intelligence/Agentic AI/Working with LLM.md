@@ -13,6 +13,10 @@
 
      ``` pip install -U "langchain-openrouter" ```
 
+  **LangChain EcoSystem**: LangChain eco system provides 3 frameworks
+   - **LangChain**: This framework is used to build AI applications
+   - **LangGraph**: This framework is used to build AI applications which has complex workflows. This basically provides facilitation for customization
+   - **LangSmith**: This framework provides observability tools which helps to monitor the AI application. Basically it will record matrices of different parameters related to AI applications like latency, token usage and cost and so on.
   **LangChain Reference**
    - [Installation](https://docs.langchain.com/oss/python/langchain/install)
    - [OpenRouter Chat Model Integration](https://docs.langchain.com/oss/python/integrations/chat/openrouter)
