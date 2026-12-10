@@ -95,5 +95,5 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
 
     So to build a utility which does this type of search we need to educate the system about the knowledge base. Basically a knowledge base would be unstructured data like pdf, word, text, image or audio. So we need to first create the embeddings of the document and store to vector database. Then a user can supply a query for retrieving relevant information. Below picture explains the process
 
-   ## Vector Embedding Ingestion and Retrieval Flow
+   ### Vector Embedding Ingestion and Retrieval Flow
 ![Vector Embedding Ingestion and Retrieval Flow](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Vector_embedding_ingestion_and_retrieval_flow.jpg)
