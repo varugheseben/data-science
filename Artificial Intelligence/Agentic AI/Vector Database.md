@@ -97,3 +97,10 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
 
        **Vector Embedding Ingestion and Retrieval Flow**
 ![Vector Embedding Ingestion and Retrieval Flow](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Vector_embedding_ingestion_and_retrieval_flow.jpg)
+
+    So we can list these steps as
+     - Load the file
+     - Break the file into pieces
+     - Create the embeddings for the pieces
+     - Save the embeddings to vector database
+     - Query the vector database
