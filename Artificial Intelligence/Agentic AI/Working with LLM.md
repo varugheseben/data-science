@@ -27,6 +27,7 @@
   - [Example 2 - Using init_chat_model](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_2.ipynb)
   - [Example 3 - Secured Way to handle API Key](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_3.ipynb)
   - [Example 4 - Controlling Non deterministic behavior of LLM](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_4.ipynb)
+  - [![View in nbviewer](https://raw.githubusercontent.com/jupyter/design/master/logos/Badges/nbviewer_badge.svg)](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/llm_implementation_4.ipynb)
 
 # Knowledge Cutoff Date of LLM
   This is the date till LLM has trained knowledge about.
