@@ -103,4 +103,8 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
      - Break the file into pieces
      - Create the embeddings for the pieces
      - Save the embeddings to vector database
-     - Query the vector database
+     - Accept prompt from user
+     - Create the embeddings of prompt
+     - Query the vector DB for prompt embeddings
+     - Pass the results from vector DB to LLM
+     - LLM will retrieve/generate relevant information related to user's prompt
