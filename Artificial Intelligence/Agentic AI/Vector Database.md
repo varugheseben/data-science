@@ -15,10 +15,6 @@ Unlike traditional relational databases (such as MySQL or PostgreSQL) that searc
  - Milvus (distributed, large-scale)
  - Chroma (lightweight, popular for local prototyping).
 
-## Vector Embedding Ingestion and Retrieval Flow
-
-![Vector Embedding Ingestion and Retrieval Flow](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Vector_embedding_ingestion_and_retrieval_flow.jpg)
-
 ## Why we need vector database ?
 
 Traditional databases(like SQL or NoSQL) store structured data and search for exact keyword match or rigid filters. AI models, however, operate on unstructured data(like text, image, audio, code)  which are represented as numerical arrays called vector embeddings.
@@ -93,4 +89,11 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
 
 ## Case Study for usage of Embedding and Vector databases
   - **Similarity Search**
+    Similarity search (also called as semantic search or nearest neighbor search) is an AI information retrieval technique that finds items based on conceptual meaning rather than exact keyword or value matches.
 
+    Instead of looking for identical words or database IDs, it converts data(such as text, images, audio) into high dimensional numerical arrays(called as vector embeddings) and uses geometry to find which stored vectors sit close to a user's query vector in multiple dimensional space.
+
+    So to build a utility which does this type of search we need to educate the system about the knowledge base. Basically a knowledge base would be unstructured data like pdf, word, text, image or audio. So we need to first create the embeddings of the document and store to vector database. Then a user can supply a query for retrieving relevant information. Below picture explains the process
+
+   ## Vector Embedding Ingestion and Retrieval Flow
+![Vector Embedding Ingestion and Retrieval Flow](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Vector_embedding_ingestion_and_retrieval_flow.jpg)
