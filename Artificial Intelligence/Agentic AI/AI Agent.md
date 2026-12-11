@@ -26,7 +26,7 @@ of its operations and verify whether its matching the expected result or not.
 
   ## How an Agent Loop Works in Practice
 
-    Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
+  Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
     
     It performs below steps
       - Observe & Plan:
