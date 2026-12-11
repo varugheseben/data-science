@@ -1,0 +1,41 @@
+# AI Agent
+  An AI agent is a software system powered by artificial intelligence—typically one or more Large Language Models (LLMs)—that can perceive its environment, reason and plan 
+toward a goal, execute actions using external tools, and observe the results in a loop until the task is complete.
+
+  Unlike a standard chatbot that simply answers a single prompt and waits for your next message, an AI agent can break a high-level objective into smaller steps, 
+check its own progress, recover from errors, and interact with APIs, databases, code interpreters, or web browsers on your behalf.
+
+  We can consider an agent as LLM + Prompt. Where prompt is the structured instructions to LLM about what action an agent needs to be done. Basically with the help of prompt,
+LLM understands the roles/responsibilities of agent, what and how to execute the work flow, what needs to be the response tone and with help of examples it can validate the output
+of its operations and verify whether its matching the expected result or not.
+
+  So we can say prompt will be having different sections
+   - Roles/Responsibilities
+   - Flow of work
+   - Tone of the response
+   - Examples for result verification
+
+  A real case agent will have following components
+   - LLM
+   - Prompt
+   - Tools
+   - Memory
+   - MCP
+   - Logging
+   - Traceability
+
+  ## How an Agent Loop Works in Practice
+    Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
+    
+    It performs below steps
+      - Observe & Plan:
+      - Act (Tool Call):
+      - Evaluate & Adapt:
+      - erify & Finish:
+    
+    
+     
+      
+    
+    
+      
