@@ -5,9 +5,7 @@ toward a goal, execute actions using external tools, and observe the results in 
   Unlike a standard chatbot that simply answers a single prompt and waits for your next message, an AI agent can break a high-level objective into smaller steps, 
 check its own progress, recover from errors, and interact with APIs, databases, code interpreters, or web browsers on your behalf.
 
-  We can consider an agent as LLM + Prompt. Where prompt is the structured instructions to LLM about what action an agent needs to be done. Basically with the help of prompt,
-LLM understands the roles/responsibilities of agent, what and how to execute the work flow, what needs to be the response tone and with help of examples it can validate the output
-of its operations and verify whether its matching the expected result or not.
+  We can consider an agent as LLM + Harness. A harness includes the prompt, the tools, and any middleware that shapes the model’s behavior. The job of a harness is to get the model the right context at the right time for the given task. And prompt is the structured instructions to LLM about what action an agent needs to be done. Basically with the help of prompt, LLM understands the roles/responsibilities of agent, what and how to execute the work flow, what needs to be the response tone and with help of examples it can validate the output of its operations and verify whether its matching the expected result or not.
 
   So we can say prompt will be having different sections
    - Roles/Responsibilities
@@ -23,6 +21,9 @@ of its operations and verify whether its matching the expected result or not.
    - MCP
    - Logging
    - Traceability
+
+  Internally an agent is a graph, a graph contains nodes and edges. So we can say an agent has nodes and edges.
+  ![Agent](https://github.com/varugheseben/data-science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Agent-1.png)
 
 ## How an Agent Loop Works in Practice
 Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
