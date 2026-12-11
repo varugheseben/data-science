@@ -108,3 +108,5 @@ $$\text{Cosine Similarity}(\vec{Q}, \vec{D}) = \frac{\vec{Q} \cdot \vec{D}}{\Ver
      - Query the vector DB for prompt embeddings
      - Pass the results from vector DB to LLM
      - LLM will retrieve/generate relevant information related to user's prompt
+
+    [Example](https://github.com/varugheseben/edurek-data_science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/similarity_search.ipynb)
