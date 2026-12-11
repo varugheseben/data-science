@@ -29,10 +29,10 @@ of its operations and verify whether its matching the expected result or not.
   Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
     
   It performs below steps
-    - Observe & Plan:
-    - Act (Tool Call):
-    - Evaluate & Adapt:
-    - Verify & Finish:
+- Observe & Plan:
+- Act (Tool Call):
+- Evaluate & Adapt:
+- Verify & Finish:
     
     
      
