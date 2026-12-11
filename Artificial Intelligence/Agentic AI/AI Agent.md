@@ -24,10 +24,10 @@ of its operations and verify whether its matching the expected result or not.
    - Logging
    - Traceability
 
-  ## How an Agent Loop Works in Practice
-     Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
+## How an Agent Loop Works in Practice
+Suppose you ask a coding or operations agent: ```"Check why the nightly report failed, fix the bug in a branch, and run the test suite."```
     
-     It performs below steps
+It performs below steps
 - Observe & Plan: Reads the error log and maps out a plan: inspect the failing script, check recent commits, apply a fix, and run tests.       
 - Act (Tool Call): Executes a file-read or search tool to examine the failing line and related configuration.
 - Evaluate & Adapt: Sees a schema mismatch or edge case, updates the code in a working branch, and triggers the test runner.
