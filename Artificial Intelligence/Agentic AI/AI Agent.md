@@ -22,7 +22,7 @@ check its own progress, recover from errors, and interact with APIs, databases, 
    - Logging
    - Traceability
 
-  Internally an agent is a graph, a graph contains nodes and edges. So we can say an agent has nodes and edges.
+  Internally an agent is a graph, a graph contains nodes and edges. So we can say an agent has nodes and edges. Where each boxes are nodes and connecting arrows are edges.
   ![Agent](https://github.com/varugheseben/data-science/blob/main/Artificial%20Intelligence/Agentic%20AI/Images/Agent-1.png)
 
 ## How an Agent Loop Works in Practice
