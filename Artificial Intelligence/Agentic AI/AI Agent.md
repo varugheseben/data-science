@@ -36,8 +36,8 @@ It performs below steps
 ## Creating agent with LangChain
 With LangChain eco system, we can create agents using 2 methods
   
-- Using create_agent(): This is provided by the LangChain framework.
-- Using stategraph: This is provided by the LangGraph framework.
+- Using create_agent(): This is provided by the LangChain framework. This method is used for creating agents which has simple to moderate complexity. 90% of the time this method is used.
+- Using stategraph: This is provided by the LangGraph framework. This method is used for creating agents which has high complexity. 10% of the time this method is used.
   
     
      
