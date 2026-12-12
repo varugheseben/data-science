@@ -35,6 +35,13 @@ It performs below steps
 - Evaluate & Adapt: Sees a schema mismatch or edge case, updates the code in a working branch, and triggers the test runner.
 - Verify & Finish: Confirms tests pass (or loops back if a test fails) and reports back with a clear summary and diff.
 
+## Communicating with Agent
+A user can communicate with agent via chat. So there different types of message will be in such communication, they are
+- System Message/Prompt: This will be the first message in the communication.
+- Human/User Message: This will be message send by human user.
+- AI Message: This will be the message responded by AI agent.
+- Tool Message: This type of message is used for communication with tools used in agent work flow.
+
 ## Creating agent with LangChain
 With LangChain eco system, we can create agents using 2 methods
   
