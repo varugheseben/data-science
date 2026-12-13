@@ -46,7 +46,8 @@ A user can communicate with agent via chat. So there different types of message 
 With LangChain eco system, we can create agents using 2 methods
   
 - Using create_agent(): This is provided by the LangChain framework. This method is used for creating agents which has simple to moderate complexity. 90% of the time this method is used.
-    - [Example -1 ](https://github.com/varugheseben/data-science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/agent_1.ipynb)
+    - [Simple Agent -1 ](https://github.com/varugheseben/data-science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/agent_1.ipynb)
+    - [Agent with Tools](https://github.com/varugheseben/data-science/blob/main/Artificial%20Intelligence/Agentic%20AI/Examples/LLM/agent_2.ipynb)
 - Using stategraph: This is provided by the LangGraph framework. This method is used for creating agents which has high complexity. 10% of the time this method is used.
   
     
