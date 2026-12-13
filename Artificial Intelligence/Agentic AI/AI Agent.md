@@ -39,7 +39,7 @@ It performs below steps
 A user can communicate with agent via chat. So there different types of message will be in such communication, they are
 - System Message/Prompt: This will be the first message in the communication.
 - Human/User Message: This will be message send by human user.
-- AI Message: This will be the message responded by AI agent.
+- AI Message: This will be the message responded by AI agent. This type of message will have details of 'reasoning_content' and 'reasoning_details'.
 - Tool Message: This type of message is used for communication with tools used in agent work flow.
 
 ## Creating agent with LangChain
